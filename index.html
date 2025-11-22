@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build Doctors - Roofing & Restoration</title>
+    <meta name="description" content="Build Doctors - Precision Roofing and Restoration Services" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;700&display=swap');
+      
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px; /* Offset for fixed navbar */
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0F1115; /* Deep dark charcoal */
+        color: #E2E8F0; /* Light slate text */
+      }
+      
+      h1, h2, h3, h4 {
+        font-family: 'Oswald', sans-serif;
+        letter-spacing: 0.025em;
+      }
+      
+      .font-serif {
+        font-family: 'Oswald', sans-serif; /* Overriding previous serif class to new brand font */
+      }
+
+      /* Cyan Pulse Animation for Box Shadows */
+      @keyframes pulse-cyan {
+        0%, 100% { box-shadow: 0 0 5px #06B6D4; }
+        50% { box-shadow: 0 0 20px #06B6D4; }
+      }
+      
+      /* Cyan Pulse Animation for SVG Strokes */
+      @keyframes pulse-stroke-cyan {
+         0%, 100% { stroke-opacity: 1; filter: drop-shadow(0 0 2px #06B6D4); }
+         50% { stroke-opacity: 0.4; filter: drop-shadow(0 0 8px #06B6D4); }
+      }
+      
+      .pulse-glow {
+        animation: pulse-cyan 2s infinite;
+      }
+
+      /* Override specifically for SVG paths to animate stroke instead of box-shadow */
+      path.pulse-glow, svg .pulse-glow {
+         animation: pulse-stroke-cyan 2s infinite ease-in-out;
+         box-shadow: none !important;
+      }
+
+      /* Hide scrollbar for clean aesthetic in horizontal scrolls if any */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      @keyframes fade-in-up {
+        0% { opacity: 0; transform: translateY(30px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+
+      .animate-fade-in-up {
+        animation: fade-in-up 1s cubic-bezier(0.2, 1, 0.3, 1) forwards;
+      }
+      
+      .animate-delay-200 { animation-delay: 0.2s; }
+      .animate-delay-400 { animation-delay: 0.4s; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
